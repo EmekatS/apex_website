@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=TASA+Explorer:wght@400..800&display=swap');
+@import "tailwindcss";
+
+:root{
+  --p: #fa8e0a;
+  --p-dark: #d37400;
+  --t: #727272;
+}
+section{
+  @apply md:px-26 md:py-4 w-full px-10;
+}
+p{
+  @apply text-[var(--t)];
+  font-family: "DM Sans", sans-serif;
+}
+.hero{
+  height: calc(100vh - 80px);
+}
+h1{
+  font-family: 'TASA Explorer', sans-serif;
+}
